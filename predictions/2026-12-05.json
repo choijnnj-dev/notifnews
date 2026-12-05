@@ -1,0 +1,199 @@
+{
+  "date": "2026-12-05",
+  "digest": {
+    "short_term": [
+      {
+        "headline": "RBI Hikes Repo Rate by 50 bps to 6%",
+        "impact": "Tightening liquidity pressures interest-sensitive sectors while supporting net interest margins.",
+        "category": "macro",
+        "source": "Economic Times",
+        "gainer": {
+          "ticker": "HDFCBANK",
+          "predicted_pct_today": 0.75,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "DLF",
+          "predicted_pct_today": -1.45,
+          "baseline_price": null
+        }
+      },
+      {
+        "headline": "US Jet Down Over Hormuz Escalates Gulf Conflict",
+        "impact": "Surging crude oil prices increase input costs for domestic refiners.",
+        "category": "geopolitical",
+        "source": "The Hindu",
+        "gainer": {
+          "ticker": "ONGC",
+          "predicted_pct_today": 1.35,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "BPCL",
+          "predicted_pct_today": -1.15,
+          "baseline_price": null
+        }
+      },
+      {
+        "headline": "India November Services PMI Accelerates to Five-Month High",
+        "impact": "Robust service sector demand boosts institutional revenue growth expectations.",
+        "category": "macro",
+        "source": "Livemint",
+        "gainer": {
+          "ticker": "INFY",
+          "predicted_pct_today": 0.85,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "MARUTI",
+          "predicted_pct_today": -0.45,
+          "baseline_price": null
+        }
+      },
+      {
+        "headline": "RBI Proposes Framework for Bank General-Purpose Bond Issuance",
+        "impact": "Access to long-term funding lowers balance sheet refinancing strain for banks.",
+        "category": "legislative",
+        "source": "Livemint",
+        "gainer": {
+          "ticker": "ICICIBANK",
+          "predicted_pct_today": 0.95,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "BAJFINANCE",
+          "predicted_pct_today": -0.65,
+          "baseline_price": null
+        }
+      },
+      {
+        "headline": "November Power Scramble Triggers Record Generation Demand",
+        "impact": "Elevated unseasonal power demand lifts revenue realization for base-load utilities.",
+        "category": "macro",
+        "source": "Livemint",
+        "gainer": {
+          "ticker": "NTPC",
+          "predicted_pct_today": 1.2,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "PAGEIND",
+          "predicted_pct_today": -0.7,
+          "baseline_price": null
+        }
+      }
+    ],
+    "long_term": [
+      {
+        "headline": "Private Capex Expansion Drives Sustained Gross Capital Formation",
+        "impact": "Multi-year corporate investment cycle provides durable pipeline for industrial infrastructure.",
+        "category": "macro",
+        "source": "Livemint",
+        "gainer": {
+          "ticker": "LT",
+          "predicted_pct_today": 0.7,
+          "timeframe": "12 months",
+          "overall_direction": "up",
+          "overall_pct": 12.5,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "HINDUNILVR",
+          "predicted_pct_today": -0.35,
+          "timeframe": "12 months",
+          "overall_direction": "down",
+          "overall_pct": 4.5,
+          "baseline_price": null
+        }
+      },
+      {
+        "headline": "India and US Advance Talks for Bilateral Trade Pact",
+        "impact": "Preferential market access will expand long-term export volumes for manufacturers.",
+        "category": "geopolitical",
+        "source": "Economic Times",
+        "gainer": {
+          "ticker": "SUNPHARMA",
+          "predicted_pct_today": 0.6,
+          "timeframe": "6 months",
+          "overall_direction": "up",
+          "overall_pct": 7.5,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "TATASTEEL",
+          "predicted_pct_today": -0.5,
+          "timeframe": "6 months",
+          "overall_direction": "down",
+          "overall_pct": 4.0,
+          "baseline_price": null
+        }
+      },
+      {
+        "headline": "Prolonged El Nino Pattern Threatens Multi-Quarter Food Inflation",
+        "impact": "Persistent agricultural supply pressure squeezes gross margins for packaged food.",
+        "category": "macro",
+        "source": "Economic Times",
+        "gainer": {
+          "ticker": "COROMANDEL",
+          "predicted_pct_today": 0.8,
+          "timeframe": "6 months",
+          "overall_direction": "up",
+          "overall_pct": 8.5,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "NESTLEIND",
+          "predicted_pct_today": -0.55,
+          "timeframe": "6 months",
+          "overall_direction": "down",
+          "overall_pct": 5.5,
+          "baseline_price": null
+        }
+      },
+      {
+        "headline": "India Targets $1 Trillion FY27 Exports Backed by FTAs",
+        "impact": "Strategic free-trade network accelerates multi-year outbound order books for engineering.",
+        "category": "legislative",
+        "source": "Economic Times",
+        "gainer": {
+          "ticker": "BHARATFORG",
+          "predicted_pct_today": 0.9,
+          "timeframe": "12 months",
+          "overall_direction": "up",
+          "overall_pct": 14.0,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "DIVISLAB",
+          "predicted_pct_today": -0.3,
+          "timeframe": "12 months",
+          "overall_direction": "down",
+          "overall_pct": 3.0,
+          "baseline_price": null
+        }
+      },
+      {
+        "headline": "Scotch Whisky Dispute Clouds India-UK Trade Agreement",
+        "impact": "Delayed import tariff cuts protect domestic premium liquor pricing power.",
+        "category": "legislative",
+        "source": "Economic Times",
+        "gainer": {
+          "ticker": "RADICO",
+          "predicted_pct_today": 0.95,
+          "timeframe": "6 months",
+          "overall_direction": "up",
+          "overall_pct": 6.5,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "UNITEDSPR",
+          "predicted_pct_today": -0.75,
+          "timeframe": "6 months",
+          "overall_direction": "down",
+          "overall_pct": 5.0,
+          "baseline_price": null
+        }
+      }
+    ]
+  }
+}

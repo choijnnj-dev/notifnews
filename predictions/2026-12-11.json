@@ -1,0 +1,199 @@
+{
+  "date": "2026-12-11",
+  "digest": {
+    "short_term": [
+      {
+        "headline": "November CPI Expected to Reach 6.3% on Food Spike",
+        "impact": "Sticky inflation dampens near-term RBI rate cut expectations, weighing on realty.",
+        "category": "macro",
+        "source": "Livemint",
+        "gainer": {
+          "ticker": "ITC",
+          "predicted_pct_today": 0.4,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "DLF",
+          "predicted_pct_today": -0.9,
+          "baseline_price": null
+        }
+      },
+      {
+        "headline": "Houthis Threaten Saudi Oil Infrastructure and Port of Jeddah",
+        "impact": "Elevated Middle East geopolitical tensions lift upstream crude realizations and freight.",
+        "category": "geopolitical",
+        "source": "The Hindu",
+        "gainer": {
+          "ticker": "ONGC",
+          "predicted_pct_today": 0.8,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "ASIANPAINT",
+          "predicted_pct_today": -0.7,
+          "baseline_price": null
+        }
+      },
+      {
+        "headline": "Centre Considers Tax Waivers for Foreign Corporate Bond Investors",
+        "impact": "Easing offshore debt investment rules lowers capital costs for financial institutions.",
+        "category": "legislative",
+        "source": "Livemint",
+        "gainer": {
+          "ticker": "PFC",
+          "predicted_pct_today": 0.7,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "HDFCBANK",
+          "predicted_pct_today": -0.3,
+          "baseline_price": null
+        }
+      },
+      {
+        "headline": "India and Canada Conclude Bilateral Pacts Ahead of Modi Visit",
+        "impact": "Renewed trade engagement supports IT exporters while agricultural import worries linger.",
+        "category": "geopolitical",
+        "source": "The Hindu",
+        "gainer": {
+          "ticker": "INFY",
+          "predicted_pct_today": 0.6,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "TATACONSUM",
+          "predicted_pct_today": -0.4,
+          "baseline_price": null
+        }
+      },
+      {
+        "headline": "November E-Way Bill Generation Drops 17.7% After Festive Peak",
+        "impact": "Post-festival freight moderation softens immediate trading sentiment across surface transport providers.",
+        "category": "macro",
+        "source": "Livemint",
+        "gainer": {
+          "ticker": "CONCOR",
+          "predicted_pct_today": 0.3,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "TCI",
+          "predicted_pct_today": -0.8,
+          "baseline_price": null
+        }
+      }
+    ],
+    "long_term": [
+      {
+        "headline": "EU Authorizes India Trade Agreement Eliminating Over 90% Tariffs",
+        "impact": "Substantial tariff cuts provide structural multi-year export tailwinds to domestic manufacturers.",
+        "category": "geopolitical",
+        "source": "Economic Times",
+        "gainer": {
+          "ticker": "KPRMILL",
+          "predicted_pct_today": 1.1,
+          "timeframe": "12 months",
+          "overall_direction": "up",
+          "overall_pct": 14.0,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "TATASTEEL",
+          "predicted_pct_today": -0.4,
+          "timeframe": "12 months",
+          "overall_direction": "down",
+          "overall_pct": 5.5,
+          "baseline_price": null
+        }
+      },
+      {
+        "headline": "ADB Upgrades India FY27 GDP Growth Projection to 7.1%",
+        "impact": "Robust capital expenditure and investment outlooks sustain multi-year core industrial expansion.",
+        "category": "macro",
+        "source": "Livemint",
+        "gainer": {
+          "ticker": "LT",
+          "predicted_pct_today": 0.8,
+          "timeframe": "9 months",
+          "overall_direction": "up",
+          "overall_pct": 8.5,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "DIVISLAB",
+          "predicted_pct_today": -0.3,
+          "timeframe": "9 months",
+          "overall_direction": "down",
+          "overall_pct": 3.5,
+          "baseline_price": null
+        }
+      },
+      {
+        "headline": "Cabinet Eyes \u20b98,872 Crore Outlay for Sagarmala 2.0 Development",
+        "impact": "Long-term maritime infrastructure expansion structurally benefits major national deep-water commercial ports.",
+        "category": "legislative",
+        "source": "Economic Times",
+        "gainer": {
+          "ticker": "ADANIPORTS",
+          "predicted_pct_today": 0.9,
+          "timeframe": "18 months",
+          "overall_direction": "up",
+          "overall_pct": 12.5,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "VRLOG",
+          "predicted_pct_today": -0.4,
+          "timeframe": "18 months",
+          "overall_direction": "down",
+          "overall_pct": 4.8,
+          "baseline_price": null
+        }
+      },
+      {
+        "headline": "8th Pay Commission Estimated to Add 0.6% GDP Fiscal Burden",
+        "impact": "Projected central pay hikes provide long-term demand catalyst for mass-market passenger vehicles.",
+        "category": "legislative",
+        "source": "Livemint",
+        "gainer": {
+          "ticker": "MARUTI",
+          "predicted_pct_today": 0.5,
+          "timeframe": "2 years",
+          "overall_direction": "up",
+          "overall_pct": 13.5,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "SBIN",
+          "predicted_pct_today": -0.3,
+          "timeframe": "2 years",
+          "overall_direction": "down",
+          "overall_pct": 4.2,
+          "baseline_price": null
+        }
+      },
+      {
+        "headline": "Asia Rice Prices Surge to Two-Year Highs on Supply Threats",
+        "impact": "Regional crop shortages enhance export mill margins while elevating food processing input expenses.",
+        "category": "macro",
+        "source": "Economic Times",
+        "gainer": {
+          "ticker": "KRBL",
+          "predicted_pct_today": 1.0,
+          "timeframe": "6 months",
+          "overall_direction": "up",
+          "overall_pct": 9.0,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "NESTLEIND",
+          "predicted_pct_today": -0.3,
+          "timeframe": "6 months",
+          "overall_direction": "down",
+          "overall_pct": 4.0,
+          "baseline_price": null
+        }
+      }
+    ]
+  }
+}

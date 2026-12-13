@@ -1,0 +1,199 @@
+{
+  "date": "2026-12-13",
+  "digest": {
+    "short_term": [
+      {
+        "headline": "India November retail inflation likely spiked to 6.3%",
+        "impact": "Dashes immediate rate cut hopes, dampening interest-rate-sensitive stocks.",
+        "category": "macro",
+        "source": "Livemint",
+        "gainer": {
+          "ticker": "HDFCBANK",
+          "predicted_pct_today": 0.4,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "BAJFINANCE",
+          "predicted_pct_today": -1.1,
+          "baseline_price": null
+        }
+      },
+      {
+        "headline": "India and Canada conclude CEPA trade pact negotiations",
+        "impact": "Tariff cuts on textiles and auto components lift export demand.",
+        "category": "geopolitical",
+        "source": "Economic Times",
+        "gainer": {
+          "ticker": "GOKEX",
+          "predicted_pct_today": 1.4,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "CHAMBLFERT",
+          "predicted_pct_today": -0.7,
+          "baseline_price": null
+        }
+      },
+      {
+        "headline": "ADB lifts India FY27 GDP growth forecast to 7.1%",
+        "impact": "Reinforces growth resilience, spurring capital inflows into domestic cyclicals.",
+        "category": "macro",
+        "source": "Livemint",
+        "gainer": {
+          "ticker": "LT",
+          "predicted_pct_today": 0.8,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "DIVISLAB",
+          "predicted_pct_today": -0.5,
+          "baseline_price": null
+        }
+      },
+      {
+        "headline": "Government launches National Military Drone Centre with seed fund",
+        "impact": "Expands domestic procurement pipeline for unmanned defence equipment manufacturers.",
+        "category": "legislative",
+        "source": "PIB India",
+        "gainer": {
+          "ticker": "IDEAFORGE",
+          "predicted_pct_today": 1.7,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "SIEMENS",
+          "predicted_pct_today": -0.3,
+          "baseline_price": null
+        }
+      },
+      {
+        "headline": "Looming US-China trade truce expiry heightens tariff risks",
+        "impact": "Supply-chain uncertainties accelerate global manufacturing relocations to India.",
+        "category": "geopolitical",
+        "source": "The Hindu",
+        "gainer": {
+          "ticker": "DIXON",
+          "predicted_pct_today": 1.2,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "TATASTEEL",
+          "predicted_pct_today": -0.9,
+          "baseline_price": null
+        }
+      }
+    ],
+    "long_term": [
+      {
+        "headline": "India-Canada trade deal targets $50 billion bilateral volume",
+        "impact": "Long-term preferential market access unlocks structural exports for manufacturers.",
+        "category": "geopolitical",
+        "source": "Economic Times",
+        "gainer": {
+          "ticker": "KPRMILL",
+          "predicted_pct_today": 0.9,
+          "timeframe": "12 months",
+          "overall_direction": "up",
+          "overall_pct": 14.5,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "NFL",
+          "predicted_pct_today": -0.6,
+          "timeframe": "12 months",
+          "overall_direction": "down",
+          "overall_pct": 6.2,
+          "baseline_price": null
+        }
+      },
+      {
+        "headline": "8th Pay Commission could raise fiscal burden by 0.6% GDP",
+        "impact": "Massively boosts middle-class household discretionary spending power over years.",
+        "category": "legislative",
+        "source": "Livemint",
+        "gainer": {
+          "ticker": "MARUTI",
+          "predicted_pct_today": 0.5,
+          "timeframe": "18 months",
+          "overall_direction": "up",
+          "overall_pct": 12.0,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "LT",
+          "predicted_pct_today": -0.4,
+          "timeframe": "18 months",
+          "overall_direction": "down",
+          "overall_pct": 5.5,
+          "baseline_price": null
+        }
+      },
+      {
+        "headline": "Industry pitches institutionalising minimum 3% GDP government capex",
+        "impact": "Guarantees multi-year funding runway for large-scale national infrastructure execution.",
+        "category": "legislative",
+        "source": "Livemint",
+        "gainer": {
+          "ticker": "LT",
+          "predicted_pct_today": 0.7,
+          "timeframe": "2 years",
+          "overall_direction": "up",
+          "overall_pct": 15.0,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "HINDUNILVR",
+          "predicted_pct_today": -0.3,
+          "timeframe": "2 years",
+          "overall_direction": "down",
+          "overall_pct": 4.5,
+          "baseline_price": null
+        }
+      },
+      {
+        "headline": "ADB raises India growth outlook while trimming China projections",
+        "impact": "Drives structural institutional capital reallocation toward Indian equity assets.",
+        "category": "macro",
+        "source": "Livemint",
+        "gainer": {
+          "ticker": "ICICIBANK",
+          "predicted_pct_today": 0.6,
+          "timeframe": "1 year",
+          "overall_direction": "up",
+          "overall_pct": 11.0,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "JSWSTEEL",
+          "predicted_pct_today": -0.5,
+          "timeframe": "1 year",
+          "overall_direction": "down",
+          "overall_pct": 7.2,
+          "baseline_price": null
+        }
+      },
+      {
+        "headline": "National drone hub established at IIT Kanpur for military tech",
+        "impact": "Anchors multi-year domestic unmanned defence tech development and orders.",
+        "category": "legislative",
+        "source": "PIB India",
+        "gainer": {
+          "ticker": "IDEAFORGE",
+          "predicted_pct_today": 1.5,
+          "timeframe": "2 years",
+          "overall_direction": "up",
+          "overall_pct": 20.0,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "BHEL",
+          "predicted_pct_today": -0.3,
+          "timeframe": "2 years",
+          "overall_direction": "down",
+          "overall_pct": 4.0,
+          "baseline_price": null
+        }
+      }
+    ]
+  }
+}

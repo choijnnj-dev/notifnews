@@ -1,0 +1,199 @@
+{
+  "date": "2026-12-15",
+  "digest": {
+    "short_term": [
+      {
+        "headline": "India and US Substantially Conclude Interim Bilateral Trade Agreement",
+        "impact": "Export-oriented textile and apparel stocks rally on tariff concessions.",
+        "category": "geopolitical",
+        "source": "Livemint - Economy",
+        "gainer": {
+          "ticker": "GOKEX",
+          "predicted_pct_today": 2.3,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "COALINDIA",
+          "predicted_pct_today": -1.1,
+          "baseline_price": null
+        }
+      },
+      {
+        "headline": "India and European Union Prepare to Sign Historic FTA",
+        "impact": "Labour-intensive exporters surge ahead of Brussels signing ceremony.",
+        "category": "geopolitical",
+        "source": "Livemint - Economy",
+        "gainer": {
+          "ticker": "KPRMILL",
+          "predicted_pct_today": 2.1,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "MARUTI",
+          "predicted_pct_today": -0.9,
+          "baseline_price": null
+        }
+      },
+      {
+        "headline": "Surging Trade Deficit and Sticky Inflation Elevate Tightening Odds",
+        "impact": "Rate-sensitive banking and real estate equities face valuation headwinds.",
+        "category": "macro",
+        "source": "Livemint - Economy",
+        "gainer": {
+          "ticker": "TCS",
+          "predicted_pct_today": 0.7,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "DLF",
+          "predicted_pct_today": -1.6,
+          "baseline_price": null
+        }
+      },
+      {
+        "headline": "Excess Edible Oil Imports Congest Ports as Prices Drop",
+        "impact": "Refiners suffer margin compression from stranded inventory and falling realizations.",
+        "category": "macro",
+        "source": "Economic Times - Economy",
+        "gainer": {
+          "ticker": "MARICO",
+          "predicted_pct_today": 1.2,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "AWL",
+          "predicted_pct_today": -2.0,
+          "baseline_price": null
+        }
+      },
+      {
+        "headline": "India Releases Scotch Consignments Following Bilateral Dispute Settlement",
+        "impact": "Foreign liquor inflows dampen pricing power for premium domestic distillers.",
+        "category": "geopolitical",
+        "source": "Livemint - Economy",
+        "gainer": {
+          "ticker": "ITC",
+          "predicted_pct_today": 0.6,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "RADICO",
+          "predicted_pct_today": -1.8,
+          "baseline_price": null
+        }
+      }
+    ],
+    "long_term": [
+      {
+        "headline": "India-US Trade Pact Targets Five Hundred Billion Dollar Bilateral Volume",
+        "impact": "Pharma generics and textile exporters secure stable multi-year export expansion.",
+        "category": "geopolitical",
+        "source": "Economic Times - Economy",
+        "gainer": {
+          "ticker": "SUNPHARMA",
+          "predicted_pct_today": 1.5,
+          "timeframe": "12 months",
+          "overall_direction": "up",
+          "overall_pct": 14.5,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "BHEL",
+          "predicted_pct_today": -0.8,
+          "timeframe": "12 months",
+          "overall_direction": "down",
+          "overall_pct": 6.2,
+          "baseline_price": null
+        }
+      },
+      {
+        "headline": "India-EU Free Trade Agreement Opens Zero-Duty Continental Access",
+        "impact": "Domestic manufacturers gain sustained multi-year European market access.",
+        "category": "geopolitical",
+        "source": "The Hindu - International",
+        "gainer": {
+          "ticker": "WELSPUNLIV",
+          "predicted_pct_today": 2.2,
+          "timeframe": "18 months",
+          "overall_direction": "up",
+          "overall_pct": 21.0,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "TATACHEM",
+          "predicted_pct_today": -0.7,
+          "timeframe": "12 months",
+          "overall_direction": "down",
+          "overall_pct": 7.5,
+          "baseline_price": null
+        }
+      },
+      {
+        "headline": "Union Budget Prioritizes Multi-Year Capital Outlay Toward Core Infrastructure",
+        "impact": "Capital goods and engineering firms secure robust multi-year order backlogs.",
+        "category": "legislative",
+        "source": "Economic Times - Economy",
+        "gainer": {
+          "ticker": "LT",
+          "predicted_pct_today": 1.7,
+          "timeframe": "24 months",
+          "overall_direction": "up",
+          "overall_pct": 26.0,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "HINDUNILVR",
+          "predicted_pct_today": -0.5,
+          "timeframe": "12 months",
+          "overall_direction": "down",
+          "overall_pct": 5.0,
+          "baseline_price": null
+        }
+      },
+      {
+        "headline": "US Preserves Tariff-Free Access for Indian Generic Pharmaceuticals",
+        "impact": "Generic formulation producers lock in sustained North American operating margins.",
+        "category": "legislative",
+        "source": "PIB India - Releases",
+        "gainer": {
+          "ticker": "DRREDDY",
+          "predicted_pct_today": 1.6,
+          "timeframe": "12 months",
+          "overall_direction": "up",
+          "overall_pct": 15.5,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "DIVISLAB",
+          "predicted_pct_today": -0.4,
+          "timeframe": "6 months",
+          "overall_direction": "down",
+          "overall_pct": 4.0,
+          "baseline_price": null
+        }
+      },
+      {
+        "headline": "Unemployment Drops to Four Point Seven Percent as Participation Expands",
+        "impact": "Sustained employment gains steadily lift formal retail and discretionary demand.",
+        "category": "macro",
+        "source": "Livemint - Economy",
+        "gainer": {
+          "ticker": "TRENT",
+          "predicted_pct_today": 1.9,
+          "timeframe": "12 months",
+          "overall_direction": "up",
+          "overall_pct": 18.5,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "MCX",
+          "predicted_pct_today": -0.6,
+          "timeframe": "12 months",
+          "overall_direction": "down",
+          "overall_pct": 5.5,
+          "baseline_price": null
+        }
+      }
+    ]
+  }
+}

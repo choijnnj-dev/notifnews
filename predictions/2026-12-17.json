@@ -1,0 +1,199 @@
+{
+  "date": "2026-12-17",
+  "digest": {
+    "short_term": [
+      {
+        "headline": "India-EU Trade Pact Eliminates Up to 17% Export Duties",
+        "impact": "Zero-duty European market access immediately lifts export margins for domestic garment makers.",
+        "category": "geopolitical",
+        "source": "Livemint - Economy",
+        "gainer": {
+          "ticker": "GOKEX",
+          "predicted_pct_today": 1.8,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "MARUTI",
+          "predicted_pct_today": -0.7,
+          "baseline_price": null
+        }
+      },
+      {
+        "headline": "India Flash PMI Accelerates to Seven-Month High in December",
+        "impact": "Stronger factory and service demand supports capital goods and industrial momentum.",
+        "category": "macro",
+        "source": "Livemint - Economy",
+        "gainer": {
+          "ticker": "LT",
+          "predicted_pct_today": 1.2,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "HINDUNILVR",
+          "predicted_pct_today": -0.6,
+          "baseline_price": null
+        }
+      },
+      {
+        "headline": "India-US Deal Channels Forty Billion Dollars Into AI Chips",
+        "impact": "Massive AI infrastructure deployments lift domestic high-performance server and tech assemblers.",
+        "category": "geopolitical",
+        "source": "Livemint - Economy",
+        "gainer": {
+          "ticker": "NETWEB",
+          "predicted_pct_today": 2.1,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "IDEA",
+          "predicted_pct_today": -1.4,
+          "baseline_price": null
+        }
+      },
+      {
+        "headline": "Red Sea Missile Interceptions Escalate Middle East Shipping Risks",
+        "impact": "Geopolitical crude transport risks elevate upstream oil realizations while squeezing paint margins.",
+        "category": "geopolitical",
+        "source": "The Hindu - International",
+        "gainer": {
+          "ticker": "ONGC",
+          "predicted_pct_today": 1.1,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "ASIANPAINT",
+          "predicted_pct_today": -0.9,
+          "baseline_price": null
+        }
+      },
+      {
+        "headline": "Subdued Rabi Sowing Threatens Extended Food Price Pressures",
+        "impact": "Protracted food inflation clouds near-term consumption volumes and postpones monetary easing.",
+        "category": "macro",
+        "source": "Livemint - Economy",
+        "gainer": {
+          "ticker": "ITC",
+          "predicted_pct_today": 0.7,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "NESTLEIND",
+          "predicted_pct_today": -1.0,
+          "baseline_price": null
+        }
+      }
+    ],
+    "long_term": [
+      {
+        "headline": "India Clinches Three Major Trade Accords Covering Global GDP",
+        "impact": "Historic tariff reductions accelerate long-term export manufacturing integration across key Western economies.",
+        "category": "geopolitical",
+        "source": "Economic Times - Economy",
+        "gainer": {
+          "ticker": "BHARATFORG",
+          "predicted_pct_today": 0.9,
+          "timeframe": "12 months",
+          "overall_direction": "up",
+          "overall_pct": 14.5,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "VOLTAS",
+          "predicted_pct_today": -0.5,
+          "timeframe": "12 months",
+          "overall_direction": "down",
+          "overall_pct": 6.2,
+          "baseline_price": null
+        }
+      },
+      {
+        "headline": "Eighth Pay Commission Outlay Risks Pausing Deficit Consolidation Path",
+        "impact": "Higher public wage outlays boost consumer discretionary demand while widening fiscal deficits.",
+        "category": "legislative",
+        "source": "Economic Times - Economy",
+        "gainer": {
+          "ticker": "MARUTI",
+          "predicted_pct_today": 0.8,
+          "timeframe": "18 months",
+          "overall_direction": "up",
+          "overall_pct": 12.0,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "SBIN",
+          "predicted_pct_today": -0.6,
+          "timeframe": "18 months",
+          "overall_direction": "down",
+          "overall_pct": 5.5,
+          "baseline_price": null
+        }
+      },
+      {
+        "headline": "India Integrates Into Horizon Europe Research and Innovation Network",
+        "impact": "Deep bilateral scientific collaboration supports long-term pharmaceutical innovation and specialty research.",
+        "category": "geopolitical",
+        "source": "The Hindu - International",
+        "gainer": {
+          "ticker": "SUNPHARMA",
+          "predicted_pct_today": 0.7,
+          "timeframe": "24 months",
+          "overall_direction": "up",
+          "overall_pct": 16.0,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "LAURUSLABS",
+          "predicted_pct_today": -0.4,
+          "timeframe": "12 months",
+          "overall_direction": "down",
+          "overall_pct": 7.0,
+          "baseline_price": null
+        }
+      },
+      {
+        "headline": "India Formalizes Policy Shift Away From Decades of Protectionism",
+        "impact": "Dismantling protective duties benefits scalable global exporters while hurting sheltered domestic producers.",
+        "category": "macro",
+        "source": "Economic Times - Economy",
+        "gainer": {
+          "ticker": "TITAN",
+          "predicted_pct_today": 0.8,
+          "timeframe": "12 months",
+          "overall_direction": "up",
+          "overall_pct": 15.0,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "AARTIIND",
+          "predicted_pct_today": -0.7,
+          "timeframe": "12 months",
+          "overall_direction": "down",
+          "overall_pct": 8.5,
+          "baseline_price": null
+        }
+      },
+      {
+        "headline": "Sustained US-India AI Chip Procurements Surge Power Demands",
+        "impact": "Gigawatt-scale AI data centre expansion drives massive multi-year power generation requirements.",
+        "category": "macro",
+        "source": "Livemint - Economy",
+        "gainer": {
+          "ticker": "TATAPOWER",
+          "predicted_pct_today": 1.0,
+          "timeframe": "24 months",
+          "overall_direction": "up",
+          "overall_pct": 21.5,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "WIPRO",
+          "predicted_pct_today": -0.5,
+          "timeframe": "12 months",
+          "overall_direction": "down",
+          "overall_pct": 6.5,
+          "baseline_price": null
+        }
+      }
+    ]
+  }
+}

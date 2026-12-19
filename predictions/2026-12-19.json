@@ -1,0 +1,199 @@
+{
+  "date": "2026-12-19",
+  "digest": {
+    "short_term": [
+      {
+        "headline": "RBI MPC Minutes Signal Sharper Interest Rate Hikes",
+        "impact": "Hawkish central bank tone pressures rate-sensitive borrowing and valuations.",
+        "category": "macro",
+        "source": "Livemint - Economy",
+        "gainer": {
+          "ticker": "ICICIBANK",
+          "predicted_pct_today": 0.6,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "DLF",
+          "predicted_pct_today": -1.3,
+          "baseline_price": null
+        }
+      },
+      {
+        "headline": "Houthi Drone Strikes Hit Saudi Arabian Oil Refineries",
+        "impact": "Supply disruption threats elevate crude prices, squeezing domestic fuel refiners.",
+        "category": "geopolitical",
+        "source": "The Hindu - International",
+        "gainer": {
+          "ticker": "ONGC",
+          "predicted_pct_today": 1.5,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "BPCL",
+          "predicted_pct_today": -1.2,
+          "baseline_price": null
+        }
+      },
+      {
+        "headline": "Bank of Japan Hikes Rates to 30-Year High",
+        "impact": "Yen carry-trade unwinding sparks short-term foreign equity capital outflows.",
+        "category": "macro",
+        "source": "Livemint - Economy",
+        "gainer": {
+          "ticker": "DIVISLAB",
+          "predicted_pct_today": 0.5,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "TATAMOTORS",
+          "predicted_pct_today": -1.1,
+          "baseline_price": null
+        }
+      },
+      {
+        "headline": "India Concludes Landmark Trade Deals With EU and US",
+        "impact": "Tariff relief directly expands immediate export shipment order books.",
+        "category": "geopolitical",
+        "source": "Economic Times - Economy",
+        "gainer": {
+          "ticker": "KPRMILL",
+          "predicted_pct_today": 1.8,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "MARUTI",
+          "predicted_pct_today": -0.7,
+          "baseline_price": null
+        }
+      },
+      {
+        "headline": "Ethanol Producers Demand Duty-Free Corn Imports Amid Shortages",
+        "impact": "Feedstock deficit pressures distilleries pending central tariff intervention.",
+        "category": "legislative",
+        "source": "Economic Times - Economy",
+        "gainer": {
+          "ticker": "BCLIND",
+          "predicted_pct_today": 1.2,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "BALRAMCHIN",
+          "predicted_pct_today": -0.8,
+          "baseline_price": null
+        }
+      }
+    ],
+    "long_term": [
+      {
+        "headline": "Eighth Pay Commission to Expand Salary and Pension Outlay",
+        "impact": "Massive wage revisions drive substantial multi-year consumer discretionary spending.",
+        "category": "legislative",
+        "source": "Economic Times - Economy",
+        "gainer": {
+          "ticker": "MARUTI",
+          "predicted_pct_today": 0.8,
+          "timeframe": "18 months",
+          "overall_direction": "up",
+          "overall_pct": 12.5,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "SBIN",
+          "predicted_pct_today": -0.4,
+          "timeframe": "18 months",
+          "overall_direction": "down",
+          "overall_pct": 4.0,
+          "baseline_price": null
+        }
+      },
+      {
+        "headline": "India-EU Free Trade Pact Slashes Export Tariffs",
+        "impact": "Structural duty cuts accelerate multi-year European market share gains.",
+        "category": "geopolitical",
+        "source": "Livemint - Economy",
+        "gainer": {
+          "ticker": "GOKEX",
+          "predicted_pct_today": 1.6,
+          "timeframe": "2 years",
+          "overall_direction": "up",
+          "overall_pct": 21.0,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "SULA",
+          "predicted_pct_today": -0.9,
+          "timeframe": "2 years",
+          "overall_direction": "down",
+          "overall_pct": 14.5,
+          "baseline_price": null
+        }
+      },
+      {
+        "headline": "Centre Sets \u20b91.5 Lakh Crore FY27 Disinvestment Target",
+        "impact": "Repeated government stake dilutions create prolonged secondary market supply.",
+        "category": "macro",
+        "source": "Economic Times - Economy",
+        "gainer": {
+          "ticker": "HDFCBANK",
+          "predicted_pct_today": 0.4,
+          "timeframe": "15 months",
+          "overall_direction": "up",
+          "overall_pct": 10.5,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "LICI",
+          "predicted_pct_today": -1.4,
+          "timeframe": "15 months",
+          "overall_direction": "down",
+          "overall_pct": 9.0,
+          "baseline_price": null
+        }
+      },
+      {
+        "headline": "Indian Firms Plan $40 Billion Yearly US Chip Purchases",
+        "impact": "Aggressive compute investments accelerate generative technology and cloud infrastructure.",
+        "category": "legislative",
+        "source": "Livemint - Economy",
+        "gainer": {
+          "ticker": "PERSISTENT",
+          "predicted_pct_today": 0.9,
+          "timeframe": "3 years",
+          "overall_direction": "up",
+          "overall_pct": 24.0,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "WIPRO",
+          "predicted_pct_today": -0.5,
+          "timeframe": "3 years",
+          "overall_direction": "down",
+          "overall_pct": 6.5,
+          "baseline_price": null
+        }
+      },
+      {
+        "headline": "Maritime Shipping Insurance Costs Plunge As War Concerns Fade",
+        "impact": "Cheaper ocean freight enhances global export margins while depressing shipping rates.",
+        "category": "macro",
+        "source": "Livemint - Economy",
+        "gainer": {
+          "ticker": "BHARATFORG",
+          "predicted_pct_today": 0.7,
+          "timeframe": "6 months",
+          "overall_direction": "up",
+          "overall_pct": 7.0,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "GESHIP",
+          "predicted_pct_today": -1.2,
+          "timeframe": "6 months",
+          "overall_direction": "down",
+          "overall_pct": 13.0,
+          "baseline_price": null
+        }
+      }
+    ]
+  }
+}

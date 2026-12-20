@@ -1,0 +1,199 @@
+{
+  "date": "2026-12-20",
+  "digest": {
+    "short_term": [
+      {
+        "headline": "Hawkish RBI Minutes Dampen Early Rate Cut Prospects",
+        "impact": "Rate-sensitive sectors face headwinds while private banks hold margin support.",
+        "category": "macro",
+        "source": "Livemint",
+        "gainer": {
+          "ticker": "HDFCBANK",
+          "predicted_pct_today": 0.6,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "DLF",
+          "predicted_pct_today": -1.2,
+          "baseline_price": null
+        }
+      },
+      {
+        "headline": "West Asia De-Escalation Drops Shipping War Risk Premiums",
+        "impact": "Lower transport insurance curbs export costs but pressures maritime freight rates.",
+        "category": "geopolitical",
+        "source": "Livemint",
+        "gainer": {
+          "ticker": "MARUTI",
+          "predicted_pct_today": 0.8,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "GEPSHIP",
+          "predicted_pct_today": -1.5,
+          "baseline_price": null
+        }
+      },
+      {
+        "headline": "Severe Rabi Crop Loss Estimates Threaten Rural Income",
+        "impact": "Depressed farm output curtails rural discretionary demand and tractor sales.",
+        "category": "macro",
+        "source": "Economic Times",
+        "gainer": {
+          "ticker": "ITC",
+          "predicted_pct_today": 0.5,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "ESCORTS",
+          "predicted_pct_today": -1.4,
+          "baseline_price": null
+        }
+      },
+      {
+        "headline": "BOJ and ECB Rate Hikes Pressure Global Liquidity",
+        "impact": "Tightening foreign monetary conditions triggers foreign portfolio outflows from equities.",
+        "category": "macro",
+        "source": "Livemint",
+        "gainer": {
+          "ticker": "SUNPHARMA",
+          "predicted_pct_today": 0.7,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "TRENT",
+          "predicted_pct_today": -1.3,
+          "baseline_price": null
+        }
+      },
+      {
+        "headline": "US Sanctions Indian Firms Over Iran Petrochemical Trade",
+        "impact": "Heightened regulatory scrutiny creates short-term freight frictions for smaller shippers.",
+        "category": "geopolitical",
+        "source": "Economic Times",
+        "gainer": {
+          "ticker": "BPCL",
+          "predicted_pct_today": 0.4,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "SCI",
+          "predicted_pct_today": -1.1,
+          "baseline_price": null
+        }
+      }
+    ],
+    "long_term": [
+      {
+        "headline": "Triad FTAs with US, EU and Canada Signed",
+        "impact": "Eliminates export duties for labour-intensive manufacturing over the coming years.",
+        "category": "geopolitical",
+        "source": "Livemint",
+        "gainer": {
+          "ticker": "KPRMILL",
+          "predicted_pct_today": 1.1,
+          "timeframe": "12 months",
+          "overall_direction": "up",
+          "overall_pct": 12.5,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "TATACHEM",
+          "predicted_pct_today": -0.6,
+          "timeframe": "12 months",
+          "overall_direction": "down",
+          "overall_pct": 6.0,
+          "baseline_price": null
+        }
+      },
+      {
+        "headline": "Eighth Pay Commission to Boost Wages by 2027",
+        "impact": "Substantial disposable income injection will drive multi-year passenger vehicle demand.",
+        "category": "macro",
+        "source": "Economic Times",
+        "gainer": {
+          "ticker": "MARUTI",
+          "predicted_pct_today": 0.7,
+          "timeframe": "18 months",
+          "overall_direction": "up",
+          "overall_pct": 14.0,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "PFC",
+          "predicted_pct_today": -0.5,
+          "timeframe": "18 months",
+          "overall_direction": "down",
+          "overall_pct": 5.5,
+          "baseline_price": null
+        }
+      },
+      {
+        "headline": "FY27 Disinvestment Pipeline Set at 1.5 Lakh Crore",
+        "impact": "Persistent share supply creates prolonged price overhang for public sector enterprises.",
+        "category": "legislative",
+        "source": "Economic Times",
+        "gainer": {
+          "ticker": "ICICIBANK",
+          "predicted_pct_today": 0.5,
+          "timeframe": "12 months",
+          "overall_direction": "up",
+          "overall_pct": 9.0,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "COALINDIA",
+          "predicted_pct_today": -0.9,
+          "timeframe": "12 months",
+          "overall_direction": "down",
+          "overall_pct": 7.5,
+          "baseline_price": null
+        }
+      },
+      {
+        "headline": "Grain Ethanol Manufacturers Seek Duty-Free Corn Imports",
+        "impact": "High feedstock costs compress grain distiller margins until import relief passes.",
+        "category": "legislative",
+        "source": "Economic Times",
+        "gainer": {
+          "ticker": "BALRAMCHIN",
+          "predicted_pct_today": 0.6,
+          "timeframe": "6 months",
+          "overall_direction": "up",
+          "overall_pct": 8.5,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "GULPOLY",
+          "predicted_pct_today": -1.2,
+          "timeframe": "6 months",
+          "overall_direction": "down",
+          "overall_pct": 7.0,
+          "baseline_price": null
+        }
+      },
+      {
+        "headline": "Tariff Concessions Offered on US Agricultural Imports",
+        "impact": "Cheaper poultry feed reduces costs while imported edible oils pressure processors.",
+        "category": "legislative",
+        "source": "Livemint",
+        "gainer": {
+          "ticker": "VENKEYS",
+          "predicted_pct_today": 0.8,
+          "timeframe": "9 months",
+          "overall_direction": "up",
+          "overall_pct": 11.0,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "AWL",
+          "predicted_pct_today": -0.7,
+          "timeframe": "9 months",
+          "overall_direction": "down",
+          "overall_pct": 6.5,
+          "baseline_price": null
+        }
+      }
+    ]
+  }
+}

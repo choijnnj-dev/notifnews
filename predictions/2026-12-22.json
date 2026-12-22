@@ -1,0 +1,199 @@
+{
+  "date": "2026-12-22",
+  "digest": {
+    "short_term": [
+      {
+        "headline": "Core Sector Output Growth Decelerates to 4.5%",
+        "impact": "Softening cement production dampens short-term industrial and infrastructure sentiment.",
+        "category": "macro",
+        "source": "Livemint",
+        "gainer": {
+          "ticker": "NTPC",
+          "predicted_pct_today": 0.5,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "ULTRACEMCO",
+          "predicted_pct_today": -1.1,
+          "baseline_price": null
+        }
+      },
+      {
+        "headline": "SBI Estimates 38 Million Tonne Crop Output Loss",
+        "impact": "Agricultural volume contraction hurts rural discretionary purchasing power immediately.",
+        "category": "macro",
+        "source": "Economic Times",
+        "gainer": {
+          "ticker": "ITC",
+          "predicted_pct_today": 0.7,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "DABUR",
+          "predicted_pct_today": -1.2,
+          "baseline_price": null
+        }
+      },
+      {
+        "headline": "Cabinet Seeks \u20b91.1 Trillion Extra Winter Session Spending",
+        "impact": "Subsidy outlays shield fertiliser margins while worsening sovereign deficit concerns.",
+        "category": "legislative",
+        "source": "Livemint",
+        "gainer": {
+          "ticker": "COROMANDEL",
+          "predicted_pct_today": 1.2,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "HDFCBANK",
+          "predicted_pct_today": -0.7,
+          "baseline_price": null
+        }
+      },
+      {
+        "headline": "Kuwait Intercepts Missiles Amid Escalating Gulf Energy Strikes",
+        "impact": "Middle East geopolitical friction drives up crude import bills.",
+        "category": "geopolitical",
+        "source": "The Hindu",
+        "gainer": {
+          "ticker": "ONGC",
+          "predicted_pct_today": 1.3,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "BPCL",
+          "predicted_pct_today": -1.4,
+          "baseline_price": null
+        }
+      },
+      {
+        "headline": "Government Introduces Three GST Amendment Bills in Parliament",
+        "impact": "Simplified procedures resolve long-standing assessment disputes for organized shippers.",
+        "category": "legislative",
+        "source": "Economic Times",
+        "gainer": {
+          "ticker": "TCIEXP",
+          "predicted_pct_today": 0.9,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "VBL",
+          "predicted_pct_today": -0.4,
+          "baseline_price": null
+        }
+      }
+    ],
+    "long_term": [
+      {
+        "headline": "Western Free Trade Accords Open $162 Billion Potential",
+        "impact": "Zero-tariff access expands multi-year export order books for domestic manufacturers.",
+        "category": "geopolitical",
+        "source": "Livemint",
+        "gainer": {
+          "ticker": "KPRMILL",
+          "predicted_pct_today": 1.2,
+          "timeframe": "12 months",
+          "overall_direction": "up",
+          "overall_pct": 15.0,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "BHEL",
+          "predicted_pct_today": -0.5,
+          "timeframe": "12 months",
+          "overall_direction": "down",
+          "overall_pct": 6.5,
+          "baseline_price": null
+        }
+      },
+      {
+        "headline": "Eighth Pay Commission to Lift Public Sector Compensation",
+        "impact": "Structural salary hikes trigger sustained passenger automobile and consumer spending.",
+        "category": "legislative",
+        "source": "Economic Times",
+        "gainer": {
+          "ticker": "MARUTI",
+          "predicted_pct_today": 0.9,
+          "timeframe": "18 months",
+          "overall_direction": "up",
+          "overall_pct": 13.0,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "IOB",
+          "predicted_pct_today": -0.6,
+          "timeframe": "18 months",
+          "overall_direction": "down",
+          "overall_pct": 7.5,
+          "baseline_price": null
+        }
+      },
+      {
+        "headline": "Green Hydrogen Expansion Stalls Over Commercial Viability Concerns",
+        "impact": "Prolonged demand deficits delay returns on heavy renewable capex.",
+        "category": "macro",
+        "source": "Livemint",
+        "gainer": {
+          "ticker": "GAIL",
+          "predicted_pct_today": 0.6,
+          "timeframe": "6 months",
+          "overall_direction": "up",
+          "overall_pct": 6.5,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "ADANIGREEN",
+          "predicted_pct_today": -1.1,
+          "timeframe": "9 months",
+          "overall_direction": "down",
+          "overall_pct": 9.0,
+          "baseline_price": null
+        }
+      },
+      {
+        "headline": "Bureaucratic Delays Stall Rare-Earth Magnet Mining Push",
+        "impact": "Persistent raw material deficits increase input vulnerability for EV suppliers.",
+        "category": "macro",
+        "source": "Livemint",
+        "gainer": {
+          "ticker": "EXIDEIND",
+          "predicted_pct_today": 0.5,
+          "timeframe": "6 months",
+          "overall_direction": "up",
+          "overall_pct": 5.0,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "SONACOMS",
+          "predicted_pct_today": -0.9,
+          "timeframe": "12 months",
+          "overall_direction": "down",
+          "overall_pct": 7.5,
+          "baseline_price": null
+        }
+      },
+      {
+        "headline": "US Lawmakers Tighten Semiconductor Restrictions on China",
+        "impact": "Western electronics supply-chain diversification permanently accelerates domestic EMS production.",
+        "category": "geopolitical",
+        "source": "The Hindu",
+        "gainer": {
+          "ticker": "DIXON",
+          "predicted_pct_today": 1.4,
+          "timeframe": "12 months",
+          "overall_direction": "up",
+          "overall_pct": 16.5,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "VOLTAS",
+          "predicted_pct_today": -0.5,
+          "timeframe": "6 months",
+          "overall_direction": "down",
+          "overall_pct": 4.5,
+          "baseline_price": null
+        }
+      }
+    ]
+  }
+}

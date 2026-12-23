@@ -1,0 +1,199 @@
+{
+  "date": "2026-12-23",
+  "digest": {
+    "short_term": [
+      {
+        "headline": "Core sector growth decelerates as cement and fertilizer output contracts",
+        "impact": "Slowing infrastructure activity dims near-term sentiment for heavy building materials",
+        "category": "macro",
+        "source": "Livemint - Economy",
+        "gainer": {
+          "ticker": "NTPC",
+          "predicted_pct_today": 0.4,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "ULTRACEMCO",
+          "predicted_pct_today": -0.8,
+          "baseline_price": null
+        }
+      },
+      {
+        "headline": "Government seeks Parliament nod for 1.10 trillion rupees extra spending",
+        "impact": "Higher energy and fertilizer subsidy payouts expand fiscal deficit concerns",
+        "category": "legislative",
+        "source": "Livemint - Economy",
+        "gainer": {
+          "ticker": "COROMANDEL",
+          "predicted_pct_today": 0.7,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "SBIN",
+          "predicted_pct_today": -0.6,
+          "baseline_price": null
+        }
+      },
+      {
+        "headline": "Banking Laws Amendment Bill referred to parliamentary standing committee",
+        "impact": "Procedural legislative pause delays expected governance flexibilities for state-owned lenders",
+        "category": "legislative",
+        "source": "The Hindu - National",
+        "gainer": {
+          "ticker": "HDFCBANK",
+          "predicted_pct_today": 0.4,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "BANKBARODA",
+          "predicted_pct_today": -0.7,
+          "baseline_price": null
+        }
+      },
+      {
+        "headline": "RBI activates multi-tranche repo injections to ease interbank liquidity",
+        "impact": "Short-term central bank cash liquidity reduces overnight interbank financing pressure",
+        "category": "macro",
+        "source": "RBI - Press Releases",
+        "gainer": {
+          "ticker": "BAJFINANCE",
+          "predicted_pct_today": 0.6,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "ICICIBANK",
+          "predicted_pct_today": -0.3,
+          "baseline_price": null
+        }
+      },
+      {
+        "headline": "West Asia strikes on cargo vessels lift shipping risk premia",
+        "impact": "Heightened maritime transit threats elevate freight charges and crude delivery costs",
+        "category": "geopolitical",
+        "source": "The Hindu - International",
+        "gainer": {
+          "ticker": "GEPSHIP",
+          "predicted_pct_today": 0.9,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "BPCL",
+          "predicted_pct_today": -0.7,
+          "baseline_price": null
+        }
+      }
+    ],
+    "long_term": [
+      {
+        "headline": "Comprehensive trade pacts open trillion dollar western market access",
+        "impact": "Preferential tariff regimes structurally boost long-term export volumes and employment",
+        "category": "geopolitical",
+        "source": "Livemint - Economy",
+        "gainer": {
+          "ticker": "KPRMILL",
+          "predicted_pct_today": 0.8,
+          "timeframe": "12 months",
+          "overall_direction": "up",
+          "overall_pct": 14.0,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "BATAINDIA",
+          "predicted_pct_today": -0.3,
+          "timeframe": "12 months",
+          "overall_direction": "down",
+          "overall_pct": 4.5,
+          "baseline_price": null
+        }
+      },
+      {
+        "headline": "Finance Minister tables three GST amendment bills in Parliament",
+        "impact": "Streamlined procedural tax norms mitigate long-running corporate litigation disputes",
+        "category": "legislative",
+        "source": "Economic Times - Economy",
+        "gainer": {
+          "ticker": "LTIM",
+          "predicted_pct_today": 0.5,
+          "timeframe": "6 months",
+          "overall_direction": "up",
+          "overall_pct": 6.5,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "MANAPPURAM",
+          "predicted_pct_today": -0.3,
+          "timeframe": "6 months",
+          "overall_direction": "down",
+          "overall_pct": 3.8,
+          "baseline_price": null
+        }
+      },
+      {
+        "headline": "Union budget prepares tiered customs duty rationalization for manufacturing",
+        "impact": "Tariff protection on finished products incentivizes domestic electronics and assemblies",
+        "category": "legislative",
+        "source": "Livemint - Economy",
+        "gainer": {
+          "ticker": "DIXON",
+          "predicted_pct_today": 0.9,
+          "timeframe": "6 months",
+          "overall_direction": "up",
+          "overall_pct": 11.5,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "VOLTAS",
+          "predicted_pct_today": -0.4,
+          "timeframe": "6 months",
+          "overall_direction": "down",
+          "overall_pct": 5.0,
+          "baseline_price": null
+        }
+      },
+      {
+        "headline": "Government weighs import duty concessions on electric vehicle research gear",
+        "impact": "Lower testing and equipment tariffs accelerate indigenous electric mobility programs",
+        "category": "legislative",
+        "source": "Livemint - Economy",
+        "gainer": {
+          "ticker": "TATAMOTORS",
+          "predicted_pct_today": 0.7,
+          "timeframe": "12 months",
+          "overall_direction": "up",
+          "overall_pct": 9.5,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "CASTROLIND",
+          "predicted_pct_today": -0.4,
+          "timeframe": "12 months",
+          "overall_direction": "down",
+          "overall_pct": 6.0,
+          "baseline_price": null
+        }
+      },
+      {
+        "headline": "India rare earth magnet project delayed by clearances and funding",
+        "impact": "Domestic component manufacturers face prolonged reliance on foreign mineral supply",
+        "category": "macro",
+        "source": "Livemint - Economy",
+        "gainer": {
+          "ticker": "HINDALCO",
+          "predicted_pct_today": 0.4,
+          "timeframe": "9 months",
+          "overall_direction": "up",
+          "overall_pct": 5.5,
+          "baseline_price": null
+        },
+        "loser": {
+          "ticker": "MOTHERSON",
+          "predicted_pct_today": -0.6,
+          "timeframe": "9 months",
+          "overall_direction": "down",
+          "overall_pct": 6.5,
+          "baseline_price": null
+        }
+      }
+    ]
+  }
+}
